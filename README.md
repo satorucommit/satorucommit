@@ -15,6 +15,9 @@
 </p>
 
 <p align="center">
+  <a href="https://linktr.ee/vedd11" target="_blank">
+    <img src="https://img.shields.io/badge/Linktree-0D1117?style=for-the-badge&logo=linktree&logoColor=43E55E" alt="Linktree" />
+  </a>
   <a href="https://vedant-portfolio-five.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
   </a>
@@ -49,8 +52,6 @@ const vedant = {
     "Human-Centered UI/UX Informed by Behavioral Psychology",
   ],
   openSource: "44+ repositories across AI, Web & Systems",
-  writing: "[https://medium.com/@vedantb3705](https://medium.com/@vedantb3705)",
-  portfolio: "[https://vedant-portfolio-five.vercel.app/](https://vedant-portfolio-five.vercel.app/)",
 };
 ```
 
@@ -122,9 +123,11 @@ const vedant = {
   </tr>
 </table>
 
-<p align="center">
-  <sub>Also building interactive design systems &amp; 3D web experiences in <a href="https://github.com/satorucommit/VED-S-UI-HUB"><b>VED's UI Hub</b></a>.</sub>
-</p>
+<div align="center">
+  <a href="https://github.com/satorucommit/VED-S-UI-HUB">
+    <img src="https://img.shields.io/badge/Explore_VED's_UI_Hub-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=38BDF8" alt="VED's UI Hub" />
+  </a>
+</div>
 
 ---
 
