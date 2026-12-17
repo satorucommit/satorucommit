@@ -18,9 +18,6 @@
   <a href="https://linktr.ee/vedd11" target="_blank">
     <img src="https://img.shields.io/badge/Linktree-0D1117?style=for-the-badge&logo=linktree&logoColor=43E55E" alt="Linktree" />
   </a>
-  <a href="https://vedant-portfolio-five.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
-  </a>
   <a href="https://medium.com/@vedantb3705" target="_blank">
     <img src="https://img.shields.io/badge/Medium-0D1117?style=for-the-badge&logo=medium&logoColor=FFFFFF" alt="Medium" />
   </a>
